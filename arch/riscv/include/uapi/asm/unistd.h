@@ -52,3 +52,7 @@ __SYSCALL(__NR_riscv_flush_icache, sys_riscv_flush_icache)
 #define __NR_riscv_hwprobe (__NR_arch_specific_syscall + 14)
 #endif
 __SYSCALL(__NR_riscv_hwprobe, sys_riscv_hwprobe)
+
+/* Private experiment ABI, not an upstream syscall assignment. */
+#define __NR_roi_timer_local (__NR_arch_specific_syscall + 0)
+__SYSCALL(__NR_roi_timer_local, sys_roi_timer_local)

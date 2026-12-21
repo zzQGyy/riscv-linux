@@ -16,6 +16,8 @@ RISC-V architecture
 
     features
 
+    roi-timer
+
 .. only::  subproject and html
 
    Indices
